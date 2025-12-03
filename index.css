@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e8e8e8;
+  text-align: center;
+}
+
+#controls {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  align-items: center;
+}
+
+#difficulty, #newGame {
+  padding: 8px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #555;
+}
+
+#newGame {
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+#newGame:hover {
+  background-color: #43a047;
+}
+
+#cont {
+  display: flex;
+  flex-direction: column;
+  margin: 20px auto;
+  width: fit-content;
+  padding: 10px;
+  background: #d0d0d0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.box {
+  border: 1px solid black;
+  width: 30px;
+  height: 30px;
+  background-color: rgb(139, 134, 134);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+  transition: 0.15s;
+}
+
+.box:hover {
+  background-color: rgb(160, 155, 155);
+}
+
+/* צבעים למספרים */
+.box.num1 { color: blue; }
+.box.num2 { color: green; }
+.box.num3 { color: red; }
+.box.num4 { color: purple; }
+.box.num5 { color: brown; }
+.box.num6 { color: turquoise; }
+.box.num7 { color: black; }
+.box.num8 { color: gray; }
+
+/* דגל */
+.box.flag {
+  background-color: #d8d8d8;
+  color: red;
+  font-size: 20px;
+}
